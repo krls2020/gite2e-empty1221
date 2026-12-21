@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "previewPortBase": 4000,
+  "servers": [
+    {
+      "name": "apppool",
+      "port": 3999,
+      "command": "npx --yes node-http-server@9.0.2 --port 3999",
+      "service": "apppool",
+      "preview": true
+    }
+  ]
+}

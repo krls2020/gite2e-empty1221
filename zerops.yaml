@@ -1,0 +1,39 @@
+zerops:
+  - setup: apppool
+    build:
+      base: alpine/nodejs@26
+    run:
+      base: alpine/nodejs@26
+      ports:
+        - port: 4001
+          httpSupport: true
+        - port: 4002
+          httpSupport: true
+        - port: 4003
+          httpSupport: true
+        - port: 4004
+          httpSupport: true
+        - port: 4005
+          httpSupport: true
+        - port: 4006
+          httpSupport: true
+        - port: 4007
+          httpSupport: true
+        - port: 4008
+          httpSupport: true
+        - port: 4009
+          httpSupport: true
+        - port: 4010
+          httpSupport: true
+      prepareCommands:
+        - sudo sh -c 'u=https://github.com/zeropsio/zcp/releases/download/v9.596.0/zcp-devsup-linux-amd64; f=/usr/local/bin/zcp-devsup; if command -v curl >/dev/null; then curl -fsSL "$u" -o "$f"; else wget -qO "$f" "$u"; fi && chmod 0755 "$f"'
+      start: zcp-devsup run
+  - setup: app
+    build:
+      base: alpine/nodejs@26
+      deployFiles:
+        - index.html
+        - styles.css
+        - script.js
+    run:
+      base: alpine/static@1.0
