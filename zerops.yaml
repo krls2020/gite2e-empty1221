@@ -31,8 +31,9 @@ zerops:
   - setup: app
     build:
       base: alpine/nodejs@26
-      buildCommands:
-        - 'mkdir -p .zcp/stage-placeholder && printf ''%s\n'' ''<!doctype html><meta charset="utf-8"><title>Not built yet</title><p>This stage shows a placeholder. Its setup "app" does not build the part yet: write its build there and deploy again.</p>'' > .zcp/stage-placeholder/index.html'
-      deployFiles: .zcp/stage-placeholder/~
+      deployFiles:
+        - index.html
+        - styles.css
+        - script.js
     run:
       base: alpine/static@1.0

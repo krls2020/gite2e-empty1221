@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gite2e-empty1221</title>
+  <meta name="description" content="A simple static website, ready to grow.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%233b5bdb'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>g</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top">gite2e</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">◐</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1>Welcome to gite2e-empty1221</h1>
+        <p class="lead">A fast, simple static website — plain HTML, CSS and JavaScript, ready to grow with you.</p>
+        <a class="button" href="#features">See what's inside</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About</h2>
+        <p>This site is a starting point. Replace this text with your own story: who you are, what you do, and why people should care.</p>
+      </div>
+    </section>
+
+    <section id="features" class="section alt">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Lightweight</h3>
+            <p>No frameworks and no build step: pages load in an instant.</p>
+          </article>
+          <article class="card">
+            <h3>Responsive</h3>
+            <p>Looks good on phones, tablets and large screens alike.</p>
+          </article>
+          <article class="card">
+            <h3>Dark mode</h3>
+            <p>Follows your system setting, with a toggle in the header.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <form class="contact-form">
+          <label>Name <input name="name" required></label>
+          <label>Email <input name="email" type="email" required></label>
+          <label>Message <textarea name="message" rows="4" required></textarea></label>
+          <button class="button" type="submit">Send</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> gite2e-empty1221</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
