@@ -32,8 +32,7 @@ zerops:
     build:
       base: alpine/nodejs@26
       deployFiles:
-        - index.html
-        - styles.css
-        - script.js
+        - worker.js
     run:
-      base: alpine/static@1.0
+      base: alpine/nodejs@26
+      start: node worker.js
