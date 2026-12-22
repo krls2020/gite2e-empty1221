@@ -33,6 +33,12 @@ zerops:
       base: alpine/nodejs@26
       deployFiles:
         - worker.js
+        - index.html
+        - styles.css
+        - script.js
     run:
       base: alpine/nodejs@26
+      ports:
+        - port: 3000
+          httpSupport: true
       start: node worker.js
