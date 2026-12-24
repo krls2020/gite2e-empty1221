@@ -28,7 +28,7 @@ zerops:
       prepareCommands:
         - sudo sh -c 'u=https://github.com/zeropsio/zcp/releases/download/v9.596.0/zcp-devsup-linux-amd64; f=/usr/local/bin/zcp-devsup; if command -v curl >/dev/null; then curl -fsSL "$u" -o "$f"; else wget -qO "$f" "$u"; fi && chmod 0755 "$f"'
       start: zcp-devsup run
-  # containers: one, because it keeps uploads on its own disk
+  # containers: several
   - setup: app
     build:
       base: alpine/nodejs@26
